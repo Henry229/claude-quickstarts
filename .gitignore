@@ -1,0 +1,8 @@
+# Agent-generated output directories
+generations/
+
+# Log files
+logs/
+
+# Environment variables (contains sensitive tokens)
+.env
